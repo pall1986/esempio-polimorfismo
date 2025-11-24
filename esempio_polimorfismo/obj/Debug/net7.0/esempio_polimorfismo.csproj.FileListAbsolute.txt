@@ -1,0 +1,15 @@
+/Users/emanuele/scuola/informatica/4/esercizi/esempio polimorfismo/esempio_polimorfismo/bin/Debug/net7.0/esempio_polimorfismo
+/Users/emanuele/scuola/informatica/4/esercizi/esempio polimorfismo/esempio_polimorfismo/bin/Debug/net7.0/esempio_polimorfismo.deps.json
+/Users/emanuele/scuola/informatica/4/esercizi/esempio polimorfismo/esempio_polimorfismo/bin/Debug/net7.0/esempio_polimorfismo.runtimeconfig.json
+/Users/emanuele/scuola/informatica/4/esercizi/esempio polimorfismo/esempio_polimorfismo/bin/Debug/net7.0/esempio_polimorfismo.dll
+/Users/emanuele/scuola/informatica/4/esercizi/esempio polimorfismo/esempio_polimorfismo/bin/Debug/net7.0/esempio_polimorfismo.pdb
+/Users/emanuele/scuola/informatica/4/esercizi/esempio polimorfismo/esempio_polimorfismo/obj/Debug/net7.0/esempio_polimorfismo.csproj.AssemblyReference.cache
+/Users/emanuele/scuola/informatica/4/esercizi/esempio polimorfismo/esempio_polimorfismo/obj/Debug/net7.0/esempio_polimorfismo.GeneratedMSBuildEditorConfig.editorconfig
+/Users/emanuele/scuola/informatica/4/esercizi/esempio polimorfismo/esempio_polimorfismo/obj/Debug/net7.0/esempio_polimorfismo.AssemblyInfoInputs.cache
+/Users/emanuele/scuola/informatica/4/esercizi/esempio polimorfismo/esempio_polimorfismo/obj/Debug/net7.0/esempio_polimorfismo.AssemblyInfo.cs
+/Users/emanuele/scuola/informatica/4/esercizi/esempio polimorfismo/esempio_polimorfismo/obj/Debug/net7.0/esempio_polimorfismo.csproj.CoreCompileInputs.cache
+/Users/emanuele/scuola/informatica/4/esercizi/esempio polimorfismo/esempio_polimorfismo/obj/Debug/net7.0/esempio_polimorfismo.dll
+/Users/emanuele/scuola/informatica/4/esercizi/esempio polimorfismo/esempio_polimorfismo/obj/Debug/net7.0/refint/esempio_polimorfismo.dll
+/Users/emanuele/scuola/informatica/4/esercizi/esempio polimorfismo/esempio_polimorfismo/obj/Debug/net7.0/esempio_polimorfismo.pdb
+/Users/emanuele/scuola/informatica/4/esercizi/esempio polimorfismo/esempio_polimorfismo/obj/Debug/net7.0/esempio_polimorfismo.genruntimeconfig.cache
+/Users/emanuele/scuola/informatica/4/esercizi/esempio polimorfismo/esempio_polimorfismo/obj/Debug/net7.0/ref/esempio_polimorfismo.dll
